@@ -32,12 +32,6 @@ This project focuses on analyzing student performance data using Python. It uses
 - Graphical representation using Matplotlib.
 - Student performance analysis.
 
-▶️ How to Run
-
-1. Download the project notebook.
-2. Open it using Jupyter Notebook or Google Colab.
-3. Run the cells to view the analysis and visualizations.
-
 👨‍💻 Author
 
 Deepak Bandare
